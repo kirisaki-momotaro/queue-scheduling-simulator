@@ -1,4 +1,4 @@
-# Queue Simulations and Scheduling
+# Queue Scheduling — Arrival Order vs. Shortest Job First
 
 **Technical University of Crete (TUC) · June 2023**<br>
 TEL 422 · Large and Social Networks · [Programming project report](TEL422_Report_Team10.pdf)
