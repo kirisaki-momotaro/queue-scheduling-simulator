@@ -40,3 +40,8 @@ The largest gaps appear at high load. In the SJF run, a long job may still be wa
 The first three cells of the Python notebook each simulate one queue. The fourth runs all three again for the comparison at the top. Each run covers 10,000 time steps at each of nine load levels.
 
 The original plots label the horizontal axis as arrival rate. The values from 0.1 to 0.9 are the **load** used by the notebook. It divides each value by 5 to get the arrival rate. The vertical axis measures time spent waiting before service begins.
+
+## Team members
+
+- Χρήστος Ιωαννίδης
+- Ηλέκτρα-Δέσποινα Παπαματθαιάκη
